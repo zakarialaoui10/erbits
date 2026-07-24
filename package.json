@@ -1,0 +1,28 @@
+{
+	"name": "erbits",
+	"version": "0.0.0",
+	"description": "brings React Bits components to every frontend ecosystem.",
+	"homepage": "https://github.com/zakarialaoui10/erbits#readme",
+	"bugs": {
+		"url": "https://github.com/zakarialaoui10/erbits/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/zakarialaoui10/erbits.git"
+	},
+	"license": "MIT",
+	"author": "zakaria elalaoui",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"devDependencies": {
+		"jsrepo": "^3.8.1"
+	},
+	"dependencies": {
+		"@gsap/react": "^2.1.2",
+		"gsap": "^3.15.0",
+		"motion": "^12.42.2"
+	}
+}
