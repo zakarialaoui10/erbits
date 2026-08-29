@@ -13,7 +13,14 @@
 	"license": "MIT",
 	"author": "zakaria elalaoui",
 	"type": "module",
-	"main": "index.js",
+	"exports": {
+		"./ziko/*": {
+			"import": "./src/ziko-bridge/main.js"
+		},
+		"./wc/*": {
+			"import": "./src/ziko-bridge/*/wc.js"
+		}
+	},
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
@@ -22,7 +29,10 @@
 	},
 	"dependencies": {
 		"@gsap/react": "^2.1.2",
+		"@r2wc/react-to-web-component": "^2.1.1",
 		"gsap": "^3.15.0",
-		"motion": "^12.42.2"
+		"motion": "^12.42.2",
+		"ziko": "^1.1.0",
+		"zikofy": "^0.7.3"
 	}
 }
